@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tarkozmarine.github.io/sitemap.xml
